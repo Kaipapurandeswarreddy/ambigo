@@ -1,43 +1,60 @@
-import { MapPin, Phone, Mail, Globe } from 'lucide-react';
+import { Globe, Mail, MapPin, Phone } from 'lucide-react';
 
-const Contactus = () => {
-  return (
-    <>
-      <div style={{"marginTop":"80px"} as any}> </div><div className="concontact-page"><div className="conmain-heading"><h1>Please get in touch and our expert support team will answer all your <span className="conhighlight">Questions</span></h1><p className="consubtitle">Our aim is to assist you! Help us Help you!</p></div><div className="concontent-container"><div className="concontact-info-card"><h2>Contact Information</h2><ul className="concontact-list"><li className="conaddress" style={{display: 'flex', alignItems: 'flex-start', gap: '8px'}}><MapPin size={20} className="shrink-0 mt-1 text-orange-500" /><span><strong className="font-semibold text-slate-800">Address:</strong> Ambigo health care private limited, JNTUA Old administrative block, Anantapur, AndhraPradesh 515002</span></li><li className="conphone" style={{display: 'flex', alignItems: 'center', gap: '8px'}}><Phone size={20} className="shrink-0 text-orange-500" /><span><strong className="font-semibold text-slate-800">Phone Number:</strong> 8985138102</span></li><li style={{display: 'flex', alignItems: 'center', gap: '8px'}}><Mail size={20} className="shrink-0 text-orange-500" /><span><strong className="font-semibold text-slate-800">Email:</strong> <a href="mailto:ambigo.in@gmail.com" className="conemail">ambigo.in@gmail.com</a></span></li><li style={{display: 'flex', alignItems: 'center', gap: '8px'}}><Globe size={20} className="shrink-0 text-orange-500" /><span><strong className="font-semibold text-slate-800">Website:</strong> <a href="https://www.ambigo.in" className="conwebsite">www.ambigo.in</a></span></li></ul><button className="conlocation-btn" onClick={() => window.open('https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('Old administrative block ,anantapur,andhrapradesh'), '_blank')}>Find Location</button></div><div className="conhelp-section"><h2>How Can We Help?</h2><p className="conhelp-text">Please select a topic below related to your inquiry. If you don't find what you need, fill out our contact form.</p><div className="conhelp-options"><p>Request a demo from one of our conversion specialists.</p><p>Discover the many ways in which our customers use Ambigo.</p></div></div></div></div><div className="conpartner-container"><div className="conpartner-header"><h2 className="consubtitle">Grow your business</h2><h1 className="contitle">Partner with Us</h1></div><div className="conpartnership-options"><div className="conpartner-card"><div className="concard-header">FOR AMBULANCE VENDORS</div><div className="concard-content"><div className="concard-details-eyebrow">For further details</div><div className="concard-contact-panel"><h3 className="concard-contact-title">Contact Information</h3><ul className="concard-contact-rows"><li><MapPin size={18} /><span><strong>Address:</strong> Ambigo health care private limited, JNTUA Old administrative block, Anantapur, AndhraPradesh 515002</span></li><li><Phone size={18} /><span><strong>Phone Number:</strong> 8985138102</span></li><li><Mail size={18} /><span><strong>Email:</strong> <a href="mailto:ambigo.in@gmail.com" className="conemail">ambigo.in@gmail.com</a></span></li><li><Globe size={18} /><span><strong>Website:</strong> <a href="https://www.ambigo.in" className="conwebsite">www.ambigo.in</a></span></li></ul></div></div></div><div className="conpartner-card"><div className="concard-header">FOR HOSPITAL INCLUDATION</div><div className="concard-content"><div className="concard-details-eyebrow">For further details</div><div className="concard-contact-panel"><h3 className="concard-contact-title">Contact Information</h3><ul className="concard-contact-rows"><li><MapPin size={18} /><span><strong>Address:</strong> Ambigo health care private limited, JNTUA Old administrative block, Anantapur, AndhraPradesh 515002</span></li><li><Phone size={18} /><span><strong>Phone Number:</strong> 8985138102</span></li><li><Mail size={18} /><span><strong>Email:</strong> <a href="mailto:ambigo.in@gmail.com" className="conemail">ambigo.in@gmail.com</a></span></li><li><Globe size={18} /><span><strong>Website:</strong> <a href="https://www.ambigo.in" className="conwebsite">www.ambigo.in</a></span></li></ul></div></div></div></div></div><div className="app-promo-container"><div className="app-promo-content"><h1 className="app-promo-title">Get more in the app</h1><div className="promo-cards-container"><div className="promo-card group">
-<div className="promo-card-content"><div className="qr-code-wrapper"><img src="user_app_link.png" alt="QR code to download Ambigo app" className="qr-code" /></div><div className="promo-text"><h2>Download the Ambigo app</h2><p>Scan to download</p></div><div 
- onClick={() => window.open('https://play.google.com/store/apps/details?id=in.ambigo.user', '_blank')}
- style={{ cursor: 'pointer' }}
- className="text-orange-500 font-bold mx-auto md:ml-auto md:mr-0 mt-4 md:mt-0 whitespace-nowrap px-4 py-2 rounded-full border border-orange-200 text-sm md:text-base group-hover:bg-orange-500 group-hover:text-white transition-colors">
-Download Now
-</div>
-</div>
-</div><div className="promo-card group">
-<div className="promo-card-content"><div className="app-logo-wrapper"><div className="app-logo-container"><img src="userapplogo.webp" alt="Ambigo logo" className="app-logo" /></div></div><div className="promo-text"><h2>Install The App to ride</h2></div><div 
- onClick={() => window.open('https://play.google.com/store/apps/details?id=in.ambigo.user', '_blank')}
- style={{ cursor: 'pointer' }}
- className="text-orange-500 font-bold mx-auto md:ml-auto md:mr-0 mt-4 md:mt-0 whitespace-nowrap px-4 py-2 rounded-full border border-orange-200 text-sm md:text-base group-hover:bg-orange-500 group-hover:text-white transition-colors">
-Start Riding
-</div>
-</div>
-</div></div><div className="promo-cards-container"><div className="promo-card group">
-<div className="promo-card-content"><div className="qr-code-wrapper"><img src="partner_link.png" alt="QR code to download Ambigo app" className="qr-code" /></div><div className="promo-text"><h2>Download the Driver Ambigo app</h2><p>Scan to download</p></div><div 
- onClick={() => window.open('https://play.google.com/store/apps/details?id=in.ambigo.driver&pcampaignid=web_share', '_blank')}
- style={{ cursor: 'pointer' }}
- className="text-orange-500 font-bold mx-auto md:ml-auto md:mr-0 mt-4 md:mt-0 whitespace-nowrap px-4 py-2 rounded-full border border-orange-200 text-sm md:text-base group-hover:bg-orange-500 group-hover:text-white transition-colors">
-Download Now
-</div>
-</div>
-</div><div className="promo-card group">
-<div className="promo-card-content"><div className="app-logo-wrapper"><div className="app-logo-container"><img src="partnerlogo.webp" alt="Ambigo logo" className="app-logo" /></div></div><div className="promo-text"><h2>Ambigo Partner app: To Drive and Earn</h2></div><div 
- onClick={() => window.open('https://play.google.com/store/apps/details?id=in.ambigo.driver&pcampaignid=web_share', '_blank')}
- style={{ cursor: 'pointer' }}
- className="text-orange-500 font-bold mx-auto md:ml-auto md:mr-0 mt-4 md:mt-0 whitespace-nowrap px-4 py-2 rounded-full border border-orange-200 text-sm md:text-base group-hover:bg-orange-500 group-hover:text-white transition-colors">
-Start Earning
-</div>
-</div>
-</div></div></div></div>
-    </>
-  );
-};
+const registeredAddress =
+  'Ambigo Health Care Private Limited, RTIH, JNTUA College of Engineering Anantapur, Anantapur, Andhra Pradesh 515002';
 
-export default Contactus;
+const ContactUs = () => (
+  <>
+    <div className="h-20" />
+    <main className="mx-auto max-w-6xl px-6 py-12">
+      <header className="mb-10 text-center">
+        <h1 className="text-4xl font-extrabold text-slate-900">Contact Ambigo</h1>
+        <p className="mt-3 text-slate-600">Our support team is here to help with questions and concerns.</p>
+      </header>
+
+      <section className="grid gap-8 md:grid-cols-2" aria-label="Company contact details">
+        <div className="rounded-3xl border border-slate-200 bg-white p-8 shadow-sm">
+          <h2 className="mb-6 text-2xl font-bold text-slate-900">Contact Information</h2>
+          <ul className="space-y-5 text-slate-700">
+            <li className="flex items-start gap-3">
+              <MapPin className="mt-1 shrink-0 text-orange-500" size={20} />
+              <span><strong>Registered office:</strong> {registeredAddress}</span>
+            </li>
+            <li className="flex items-center gap-3">
+              <Phone className="shrink-0 text-orange-500" size={20} />
+              <span><strong>Phone:</strong> <a href="tel:+918958138102">+91 8958138102</a></span>
+            </li>
+            <li className="flex items-center gap-3">
+              <Mail className="shrink-0 text-orange-500" size={20} />
+              <span><strong>Email:</strong> <a href="mailto:ambigo.in@gmail.com">ambigo.in@gmail.com</a></span>
+            </li>
+            <li className="flex items-center gap-3">
+              <Globe className="shrink-0 text-orange-500" size={20} />
+              <span><strong>Website:</strong> <a href="https://www.ambigo.in">www.ambigo.in</a></span>
+            </li>
+          </ul>
+          <p className="mt-6 font-semibold text-slate-800">CIN: U86909AP2025PTC118664</p>
+        </div>
+
+        <div className="rounded-3xl border border-orange-100 bg-orange-50/60 p-8">
+          <h2 className="text-2xl font-bold text-slate-900">Partner with us</h2>
+          <p className="mt-3 leading-relaxed text-slate-700">
+            Ambigo is a technology aggregator. Ambulances are owned and operated by independent
+            partners. Verification is mandatory before any partner goes live.
+          </p>
+          <a
+            href="/partner-verification-compliance.html"
+            className="mt-5 inline-block font-bold text-orange-700 underline underline-offset-4"
+          >
+            Partner Verification &amp; Compliance
+          </a>
+          <p className="mt-6 text-sm text-slate-600">
+            For a life-threatening emergency, also call 108 or 112.
+          </p>
+        </div>
+      </section>
+    </main>
+  </>
+);
+
+export default ContactUs;

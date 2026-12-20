@@ -25,29 +25,6 @@ function StoreBadgeGoogle() {
   );
 }
 
-function StoreBadgeApple() {
-  return (
-    <a
-      href={PLAY_STORE_URL}
-      target="_blank"
-      rel="noopener noreferrer"
-      className="ambigo-store-badge"
-      aria-label="Download on the App Store"
-    >
-      <svg className="ambigo-store-badge__icon" viewBox="0 0 24 24" aria-hidden="true">
-        <path
-          fill="currentColor"
-          d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17.2 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"
-        />
-      </svg>
-      <span className="ambigo-store-badge__text">
-        <span className="ambigo-store-badge__eyebrow">Download on the</span>
-        <span className="ambigo-store-badge__name">App Store</span>
-      </span>
-    </a>
-  );
-}
-
 const PreFooterCta = () => {
   return (
     <section className="ambigo-prefooter-cta" aria-labelledby="prefooter-cta-title">
@@ -86,29 +63,8 @@ const PreFooterCta = () => {
             matters most.
           </p>
 
-          <div className="ambigo-prefooter-cta__rating" aria-label="Highly rated by users">
-            <div className="ambigo-prefooter-cta__stars" aria-hidden="true">
-              {[0, 1, 2, 3, 4].map((i) => (
-                <svg key={i} viewBox="0 0 20 20" className="ambigo-prefooter-cta__star">
-                  <path
-                    fill="currentColor"
-                    d="M10 1.5l2.47 5.01 5.53.8-4 3.9.94 5.5L10 14.26 5.06 16.71l.94-5.5-4-3.9 5.53-.8L10 1.5z"
-                  />
-                </svg>
-              ))}
-            </div>
-            <p className="ambigo-prefooter-cta__rating-text">
-              <strong>4.8</strong>
-              <span className="ambigo-prefooter-cta__rating-sep" aria-hidden="true">
-                ·
-              </span>
-              Trusted by patients &amp; partners nationwide
-            </p>
-          </div>
-
           <div className="ambigo-prefooter-cta__stores">
             <StoreBadgeGoogle />
-            <StoreBadgeApple />
           </div>
         </div>
 

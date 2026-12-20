@@ -25,7 +25,11 @@ const Footer = () => {
         <div>
           <h4 className="font-extrabold text-slate-900 mb-6">Legal & Reach Us</h4>
           <ul className="space-y-4 text-sm font-medium text-slate-500">
-            <li><Link to="/terms" className="hover:text-orange-500 transition-colors">Terms and Conditions</Link></li>
+            <li><a href="/terms-conditions.html" className="hover:text-orange-500 transition-colors">Terms &amp; Conditions</a></li>
+            <li><a href="/privacy-policy.html" className="hover:text-orange-500 transition-colors">Privacy Policy</a></li>
+            <li><a href="/cancellation-refunds.html" className="hover:text-orange-500 transition-colors">Refund &amp; Cancellation Policy</a></li>
+            <li><a href="/partner-agreement.html" className="hover:text-orange-500 transition-colors">Partner Agreement</a></li>
+            <li><a href="/partner-verification-compliance.html" className="hover:text-orange-500 transition-colors">Partner Verification &amp; Compliance</a></li>
             <li><Link to="/contactus" className="hover:text-orange-500 transition-colors">Contact Support</Link></li>
             <li><Link to="/training" className="hover:text-orange-500 transition-colors">Paramedical Training</Link></li>
             <li><a href="https://www.google.com/maps/search/?api=1&query=Old%20administrative%20block%20%2Canantapur%2Candhrapradesh" target="_blank" rel="noreferrer" className="hover:text-orange-500 transition-colors">Location</a></li>
@@ -48,8 +52,13 @@ const Footer = () => {
         </div>
       </div>
       
-      <div className="ambigo-footer__bottom max-w-7xl mx-auto px-6 lg:px-12 pt-8 border-t border-slate-100 flex justify-between items-center text-sm font-medium text-slate-400">
-        <p>© 2026 Ambigo. All Rights Reserved.</p>
+      <div className="ambigo-footer__bottom max-w-7xl mx-auto px-6 lg:px-12 pt-8 border-t border-slate-100 text-sm font-medium text-slate-500">
+        <p className="font-bold text-slate-800">Ambigo Health Care Private Limited</p>
+        <p>CIN: U86909AP2025PTC118664 | DPIIT Recognition No.: DIPP225480</p>
+        <p>Registered office: Ambigo Health Care Private Limited, RTIH, JNTUA College of Engineering Anantapur, Anantapur, Andhra Pradesh 515002</p>
+        <p>Phone: <a href="tel:+918958138102">+91 8958138102</a> | Email: <a href="mailto:ambigo.in@gmail.com">ambigo.in@gmail.com</a></p>
+        <p className="mt-4">Ambigo is a technology platform. Ambulance services are provided by independent, verified partners. In a life-threatening emergency, also call 108 or 112.</p>
+        <p className="mt-4">© 2026 Ambigo Health Care Private Limited. All rights reserved.</p>
       </div>
     </footer>
   );

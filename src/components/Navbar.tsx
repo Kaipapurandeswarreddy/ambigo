@@ -54,7 +54,7 @@ const Navbar = () => {
             ))}
           </div>
           <div className="flex items-center gap-3 shrink-0">
-            <a href="tel:+918985138102" className="ambigo-btn-outline hidden lg:inline-flex text-sm py-2.5 px-5">
+            <a href="tel:+918958138102" className="ambigo-btn-outline hidden lg:inline-flex text-sm py-2.5 px-5">
               Call Now
             </a>
             <a
@@ -99,7 +99,7 @@ const Navbar = () => {
             Download App
           </a>
           <a
-            href="tel:+918985138102"
+            href="tel:+918958138102"
             className="rounded-xl border border-orange-200 px-4 py-3 text-center text-[#ff6b21] font-bold"
             onClick={() => setIsOpen(false)}
           >

@@ -267,7 +267,7 @@ const Home = () => {
                     </a>
 
                     <a
-                      href="tel:+918985138102"
+                      href="tel:+918958138102"
                       className="ambigo-btn-outline w-full py-3 px-6 text-xs justify-center gap-2.5"
                     >
                       <span className="w-7 h-7 rounded-full bg-orange-50 flex items-center justify-center text-[#ff8c42] shrink-0">
@@ -285,7 +285,7 @@ const Home = () => {
                           />
                         </svg>
                       </span>
-                      CALL: +91 8985138102
+                      CALL: +91 8958138102
                     </a>
                   </div>
                 </div>
@@ -1182,6 +1182,39 @@ const Home = () => {
         </div>
       </section>
       <TrustedPartners />
+      <section className="bg-white px-6 py-16 lg:px-12" aria-labelledby="partner-verification-title">
+        <div className="mx-auto max-w-7xl rounded-3xl border border-orange-100 bg-orange-50/50 p-8 md:p-12">
+          <p className="text-sm font-bold uppercase tracking-wider text-orange-600">Partner safety</p>
+          <h2 id="partner-verification-title" className="mt-2 text-3xl font-extrabold text-slate-900">
+            How we verify partners
+          </h2>
+          <p className="mt-4 max-w-3xl leading-relaxed text-slate-600">
+            Ambigo is a technology-enabled healthcare and emergency transportation aggregator.
+            Ambulances are owned and operated by independent partners. Verification is mandatory
+            before any partner goes live on Ambigo.
+          </p>
+          <ol className="mt-8 grid gap-5 md:grid-cols-3">
+            {[
+              ['1. Register', 'Partners submit vehicle, driver, medical staff and business documents.'],
+              ['2. Document check', 'Our team checks document validity, expiry dates, names and vehicle details.'],
+              ['3. Verify', 'Details are cross-checked; a photo, video or physical ambulance check may be requested.'],
+              ['4. Verified Partner badge', 'Only approved partners receive the badge and can go live.'],
+              ['5. Re-verify', 'Documents are reviewed on renewal. Expired documents result in suspension.'],
+            ].map(([title, description]) => (
+              <li key={title} className="rounded-2xl bg-white p-5 shadow-sm">
+                <h3 className="font-bold text-slate-900">{title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-slate-600">{description}</p>
+              </li>
+            ))}
+          </ol>
+          <a
+            href="/partner-verification-compliance.html"
+            className="mt-7 inline-flex font-bold text-orange-700 underline underline-offset-4"
+          >
+            View required documents and compliance details
+          </a>
+        </div>
+      </section>
       {/* --- AWARDS & ACHIEVEMENTS --- */}
       <div className="bg-slate-50 w-full relative overflow-hidden flex flex-col items-center">
         <LampContainer>

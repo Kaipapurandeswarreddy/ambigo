@@ -23,16 +23,6 @@ const teamMembers = [
     email: "#"
   },
   {
-    name: "G Avineshwar",
-    role: "Software Enginner at Hashedin By Deloitte",
-    bio: "Designs, deploy & Maintains company Websites with 1 Year of Excellence",
-    image: "/avinesh.JPG",
-    categories: ["Development"],
-    linkedin: "https://www.linkedin.com/in/avineshwarg",
-    twitter: "#",
-    email: "#"
-  },
-  {
     name: "Vara Prasad Reddy",
     role: "Advisor",
     bio: "Senior Software Developer, TCS | 6+ years Experince| Based in sweden",
