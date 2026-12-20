@@ -1,5 +1,8 @@
 
-import { Apple, Play } from 'lucide-react';
+import { Play } from 'lucide-react';
+
+const USER_PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=in.ambigo.user';
+const PARTNER_PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=in.ambigo.driver&pcampaignid=web_share';
 
 const AppDownload: React.FC = () => {
   return (
@@ -32,13 +35,10 @@ const AppDownload: React.FC = () => {
                     <p className="text-red-100 text-sm">Book rides & services</p>
                   </div>
                 </div>
-                <div className="flex gap-2">
-                  <button className="flex-1 bg-black text-white px-4 py-2 rounded-xl flex items-center justify-center gap-2 hover:bg-gray-900 transition-colors">
-                    <Apple size={20} /> <span className="text-sm font-semibold">App Store</span>
-                  </button>
-                  <button className="flex-1 bg-black text-white px-4 py-2 rounded-xl flex items-center justify-center gap-2 hover:bg-gray-900 transition-colors">
+                <div className="flex">
+                  <a href={USER_PLAY_STORE_URL} target="_blank" rel="noopener noreferrer" className="flex-1 bg-black text-white px-4 py-2 rounded-xl flex items-center justify-center gap-2 hover:bg-gray-900 transition-colors">
                     <Play size={20} /> <span className="text-sm font-semibold">Google Play</span>
-                  </button>
+                  </a>
                 </div>
               </div>
 
@@ -53,13 +53,10 @@ const AppDownload: React.FC = () => {
                     <p className="text-red-100 text-sm">Partner with us</p>
                   </div>
                 </div>
-                <div className="flex gap-2">
-                  <button className="flex-1 bg-black text-white px-4 py-2 rounded-xl flex items-center justify-center gap-2 hover:bg-gray-900 transition-colors">
-                    <Apple size={20} /> <span className="text-sm font-semibold">App Store</span>
-                  </button>
-                  <button className="flex-1 bg-black text-white px-4 py-2 rounded-xl flex items-center justify-center gap-2 hover:bg-gray-900 transition-colors">
+                <div className="flex">
+                  <a href={PARTNER_PLAY_STORE_URL} target="_blank" rel="noopener noreferrer" className="flex-1 bg-black text-white px-4 py-2 rounded-xl flex items-center justify-center gap-2 hover:bg-gray-900 transition-colors">
                     <Play size={20} /> <span className="text-sm font-semibold">Google Play</span>
-                  </button>
+                  </a>
                 </div>
               </div>
             </div>
